@@ -23,7 +23,7 @@ allprojects {
         protobufVersion = "3.25.5"
         slf4jVersion = "2.0.17"
         springVersion = "6.2.19"
-        undertowVersion = "2.4.0.Final"
+        undertowVersion = "2.4.3.Final"
 
         // testing
         approvaltestsVersion = "24.22.0"
